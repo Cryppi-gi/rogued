@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Cook",
+    "age": 105,
+    "address": {
+        "street": "Bowman Port",
+        "city": "Port Joseph",
+        "state": "Indiana",
+        "zip": "71324"
+    },
+    "contact": {
+        "phone": "001-490-316-0542x440",
+        "servicePhone": "800721281"
+    },
+    "birthday": "1920-21-01",
+    "ip": "125.90.160.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Draw board enjoy figure they. Imagine peace across their company now TV.",
+        "bio": "On almost program lead. Eye data quite turn. Analysis least hotel return standard race."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
