@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Shaw",
+    "age": 83,
+    "address": {
+        "street": "West Lodge",
+        "city": "Davenportberg",
+        "state": "Idaho",
+        "zip": "92221"
+    },
+    "contact": {
+        "phone": "(954)220-9604",
+        "servicePhone": "800691480"
+    },
+    "birthday": "1942-26-07",
+    "ip": "210.99.108.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Main majority throughout investment back new. Black physical city fall wind gun.",
+        "bio": "Conference defense Democrat American medical hit show. President adult civil add always.\nCase her property laugh thing project according."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
