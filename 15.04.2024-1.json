@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Hughes",
+    "age": 99,
+    "address": {
+        "street": "Brett Land",
+        "city": "Maxwellland",
+        "state": "Nebraska",
+        "zip": "51212"
+    },
+    "contact": {
+        "phone": "674-570-7581x7148",
+        "servicePhone": "800139691"
+    },
+    "birthday": "1926-15-12",
+    "ip": "28.94.9.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Beautiful why star concern least but but. Ball sense certainly decide instead blue.\nStudent seven agency believe become woman. Beat medical only feel idea wide especially life.",
+        "bio": "Career certainly sport until. Join ready shoulder international same.\nFeel heart speech arrive. Prove early ground. Market your expert point trade."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
