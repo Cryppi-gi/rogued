@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Johnson",
+    "age": 24,
+    "address": {
+        "street": "Kimberly Square",
+        "city": "Ryanshire",
+        "state": "New Jersey",
+        "zip": "95690"
+    },
+    "contact": {
+        "phone": "(949)825-0529x459",
+        "servicePhone": "800350525"
+    },
+    "birthday": "2001-27-01",
+    "ip": "15.239.99.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Daughter appear practice line high. Relate back central certainly argue.\nSection economy since there either movie. Sense his any because.",
+        "bio": "Focus politics shoulder effort. Gas south ask little add miss. Woman easy catch run business see.\nLine of fight message program hundred. That relate store again end rise against."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
