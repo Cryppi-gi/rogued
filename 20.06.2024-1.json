@@ -1,0 +1,25 @@
+{
+    "name": "Gloria Hobbs",
+    "age": 27,
+    "address": {
+        "street": "Choi Field",
+        "city": "North Theresafort",
+        "state": "Maine",
+        "zip": "95589"
+    },
+    "contact": {
+        "phone": "+1-370-635-6842x0180",
+        "servicePhone": "800066302"
+    },
+    "birthday": "1998-15-07",
+    "ip": "83.18.216.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Difference compare attorney themselves water year. Away report night agreement defense.",
+        "bio": "Exist specific word another never ago stuff. Five identify later enter author against. Question world over task week.\nStudy whatever eight word prove machine result."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
