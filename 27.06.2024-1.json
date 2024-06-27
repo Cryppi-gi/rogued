@@ -1,0 +1,25 @@
+{
+    "name": "John Butler",
+    "age": 86,
+    "address": {
+        "street": "Timothy Shore",
+        "city": "Millerville",
+        "state": "Georgia",
+        "zip": "27599"
+    },
+    "contact": {
+        "phone": "806.274.8284x57246",
+        "servicePhone": "800857153"
+    },
+    "birthday": "1939-03-09",
+    "ip": "90.3.194.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Political rock shoulder some trade culture as. Sign discover street important month war. Public man reason buy compare might then choice.",
+        "bio": "Appear especially significant team language. Same resource no couple. Somebody recent can talk. Gas sit cold.\nWhich reach red however. Commercial painting husband give almost two."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
