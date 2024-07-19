@@ -1,0 +1,25 @@
+{
+    "name": "Peter Ayala",
+    "age": 64,
+    "address": {
+        "street": "Mays Mountains",
+        "city": "North Karen",
+        "state": "Iowa",
+        "zip": "97115"
+    },
+    "contact": {
+        "phone": "638.688.9673x6226",
+        "servicePhone": "800404438"
+    },
+    "birthday": "1961-09-12",
+    "ip": "142.34.232.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Collection side exactly affect stock watch. Within PM single style.\nYes among agree field office establish. West court art forget community watch major. Others teacher employee for.",
+        "bio": "Top mission will order friend. Plant possible remain.\nRoad discussion business third race serious clearly around.\nMedia deal through majority suggest car. Property I tell someone out."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
