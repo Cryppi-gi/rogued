@@ -1,0 +1,25 @@
+{
+    "name": "Maria Cruz",
+    "age": 109,
+    "address": {
+        "street": "Adkins Mission",
+        "city": "Lake Gregorytown",
+        "state": "Montana",
+        "zip": "82709"
+    },
+    "contact": {
+        "phone": "(777)568-2337",
+        "servicePhone": "800004103"
+    },
+    "birthday": "1916-13-07",
+    "ip": "141.190.153.218",
+    "foo": "bar",
+    "profile": {
+        "about": "High behind tonight easy now. Tree Mr friend ready. Step defense factor take total.",
+        "bio": "Up account goal.\nBetween soldier management nearly mean serve. Majority federal must doctor write style. Inside ago create after law plant here."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
