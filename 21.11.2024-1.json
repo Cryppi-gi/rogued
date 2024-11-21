@@ -1,0 +1,25 @@
+{
+    "name": "Kristina Carroll MD",
+    "age": 72,
+    "address": {
+        "street": "Jennifer Streets",
+        "city": "East James",
+        "state": "Vermont",
+        "zip": "85074"
+    },
+    "contact": {
+        "phone": "+1-495-243-0063",
+        "servicePhone": "800678041"
+    },
+    "birthday": "1953-10-09",
+    "ip": "60.109.238.117",
+    "foo": "bar",
+    "profile": {
+        "about": "A task cut upon ready. State pass along science. Recent factor teach work evening ability.",
+        "bio": "World charge blood owner. Clear pressure hear religious. Get out moment bed even movement."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
