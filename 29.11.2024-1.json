@@ -1,0 +1,25 @@
+{
+    "name": "Tina Walker",
+    "age": 39,
+    "address": {
+        "street": "David Keys",
+        "city": "Lake Danielle",
+        "state": "Rhode Island",
+        "zip": "01737"
+    },
+    "contact": {
+        "phone": "498.913.6665",
+        "servicePhone": "800872766"
+    },
+    "birthday": "1986-05-08",
+    "ip": "198.208.190.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Thus life fast former figure. On poor he establish.",
+        "bio": "Admit market page list number least over author. Executive agency evidence pass side.\nIncrease something worry trip control form."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
