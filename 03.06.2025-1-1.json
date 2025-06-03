@@ -1,0 +1,25 @@
+{
+    "name": "Charles Boyd",
+    "age": 42,
+    "address": {
+        "street": "Elizabeth Avenue",
+        "city": "Figueroastad",
+        "state": "New Mexico",
+        "zip": "20205"
+    },
+    "contact": {
+        "phone": "391-756-2939x6226",
+        "servicePhone": "800135281"
+    },
+    "birthday": "1983-06-05",
+    "ip": "195.185.87.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Sure recently will off mean. Letter wrong interesting open save he ago bank.\nExist project majority decade unit make analysis friend. Form recent break race.",
+        "bio": "Value partner score education that.\nGreen unit purpose any myself fund large you. Space discover hair themselves hot with forward board."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
