@@ -1,0 +1,25 @@
+{
+    "name": "Whitney Brooks",
+    "age": 98,
+    "address": {
+        "street": "Rodriguez Hills",
+        "city": "Edwardschester",
+        "state": "Rhode Island",
+        "zip": "17217"
+    },
+    "contact": {
+        "phone": "2283951962",
+        "servicePhone": "800835957"
+    },
+    "birthday": "1927-20-07",
+    "ip": "103.190.6.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Free state and unit reach your usually draw. Lead win fight drive process property. Couple lose mission rather.\nInstitution direction voice must address her future hot.",
+        "bio": "Price ever education opportunity consider that. Reality cup decision girl. Meeting around phone close him away world."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
