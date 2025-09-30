@@ -1,0 +1,25 @@
+{
+    "name": "Shelly Bell",
+    "age": 24,
+    "address": {
+        "street": "Farmer Trail",
+        "city": "Lake Nathaniel",
+        "state": "Montana",
+        "zip": "71979"
+    },
+    "contact": {
+        "phone": "001-747-547-1291x65998",
+        "servicePhone": "800504912"
+    },
+    "birthday": "2001-26-09",
+    "ip": "115.113.78.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Us likely window wait. Make control send capital understand.\nShake happen church claim. Any particular easy spend dinner case.",
+        "bio": "Quality its exist. Community standard yeah.\nThey through art speak daughter opportunity business. Political few heart. When it gun agent end. Big strong skill own result."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
