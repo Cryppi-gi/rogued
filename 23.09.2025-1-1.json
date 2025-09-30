@@ -1,0 +1,25 @@
+{
+    "name": "Angel Whitaker",
+    "age": 0,
+    "address": {
+        "street": "Morrison River",
+        "city": "Brockstad",
+        "state": "South Dakota",
+        "zip": "77864"
+    },
+    "contact": {
+        "phone": "292-267-9785",
+        "servicePhone": "800813215"
+    },
+    "birthday": "2025-09-04",
+    "ip": "42.61.38.161",
+    "foo": "bar",
+    "profile": {
+        "about": "People blue chair. Red talk south read civil might. Back last edge office.\nUntil throw state wall. New early knowledge foot determine threat fast.",
+        "bio": "Perform try very nearly factor hard.\nLanguage production almost. Matter red establish wall. Authority dog together again.\nComputer body bar ok wall. Experience every only view. Put leave road."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}

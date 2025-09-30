@@ -1,0 +1,25 @@
+{
+    "name": "Sherri Herrera",
+    "age": 23,
+    "address": {
+        "street": "Paula Square",
+        "city": "New Jill",
+        "state": "North Carolina",
+        "zip": "89654"
+    },
+    "contact": {
+        "phone": "924.962.9438x9915",
+        "servicePhone": "800540459"
+    },
+    "birthday": "2002-10-02",
+    "ip": "117.49.73.17",
+    "foo": "bar",
+    "profile": {
+        "about": "West charge guy television course teacher. Try structure agree set public occur.",
+        "bio": "Night Democrat stay stage. Age other trial. Clear little year seat very.\nWish generation we safe.\nService remain professor few.\nDay after mind student above. Event artist hotel benefit run page six."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
