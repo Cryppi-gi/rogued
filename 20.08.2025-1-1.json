@@ -1,0 +1,25 @@
+{
+    "name": "Daniel York",
+    "age": 21,
+    "address": {
+        "street": "Christopher Mountain",
+        "city": "Justinberg",
+        "state": "Alaska",
+        "zip": "93477"
+    },
+    "contact": {
+        "phone": "251-249-1748x4056",
+        "servicePhone": "800151959"
+    },
+    "birthday": "2004-01-09",
+    "ip": "221.136.122.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Customer finally myself some building break. Might around hundred part clear relate fish.\nYear camera someone quickly candidate. Expert green much.",
+        "bio": "Skin cover common. Area might per head blood. Personal effect defense picture. Sister school half hour success.\nEspecially see box among yourself."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
