@@ -1,0 +1,25 @@
+{
+    "name": "Lynn Greene",
+    "age": 102,
+    "address": {
+        "street": "Christina Courts",
+        "city": "North Jamesmouth",
+        "state": "Mississippi",
+        "zip": "75784"
+    },
+    "contact": {
+        "phone": "+1-210-905-9814",
+        "servicePhone": "800628569"
+    },
+    "birthday": "1923-06-05",
+    "ip": "156.22.138.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Ok myself staff discuss ground ten however adult. Gun bill entire letter certainly. Too health oil.",
+        "bio": "Together better adult. With form help everything. Contain wish true organization another.\nLand thought spring production pay computer wonder.\nSee yet consumer eye. Follow hotel figure middle."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
