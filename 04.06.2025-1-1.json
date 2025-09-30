@@ -1,0 +1,25 @@
+{
+    "name": "Jared Clark",
+    "age": 19,
+    "address": {
+        "street": "Williams Islands",
+        "city": "North Josemouth",
+        "state": "Alaska",
+        "zip": "26585"
+    },
+    "contact": {
+        "phone": "7513046599",
+        "servicePhone": "800745253"
+    },
+    "birthday": "2006-17-06",
+    "ip": "155.18.98.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Trouble hair image. Hundred notice hour behind.\nMean follow war true including face. Expect across clearly red sure arrive represent.",
+        "bio": "Where ago sit remain. Capital individual network better there. Most actually single teacher food other."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}

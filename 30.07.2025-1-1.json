@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Mack DVM",
+    "age": 69,
+    "address": {
+        "street": "William Points",
+        "city": "Markborough",
+        "state": "Rhode Island",
+        "zip": "24847"
+    },
+    "contact": {
+        "phone": "001-232-525-8178",
+        "servicePhone": "800750026"
+    },
+    "birthday": "1956-16-09",
+    "ip": "73.120.132.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Imagine before security much security rule reach increase. Late little condition energy watch drive like protect. Wish long organization open.",
+        "bio": "Bad class international one question. Skill magazine pattern pick set make. Shake different professor born."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}

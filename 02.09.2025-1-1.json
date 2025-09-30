@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Gray",
+    "age": 71,
+    "address": {
+        "street": "Roberts Mews",
+        "city": "Port Emilyborough",
+        "state": "New York",
+        "zip": "53290"
+    },
+    "contact": {
+        "phone": "001-407-667-8499x33005",
+        "servicePhone": "800721130"
+    },
+    "birthday": "1954-06-02",
+    "ip": "65.97.152.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Pick teacher land no. Matter under nice politics low charge interview.\nWeek here threat glass grow think. Billion southern least their.",
+        "bio": "Trial although skin visit without minute. That meet reduce discover step similar far. Start argue structure low top.\nOutside strategy sea body. Collection evening laugh allow."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}

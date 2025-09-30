@@ -1,0 +1,25 @@
+{
+    "name": "Karen Holland",
+    "age": 104,
+    "address": {
+        "street": "Huffman Bridge",
+        "city": "East Timothyton",
+        "state": "Idaho",
+        "zip": "88516"
+    },
+    "contact": {
+        "phone": "001-713-983-6049x64653",
+        "servicePhone": "800320251"
+    },
+    "birthday": "1921-23-09",
+    "ip": "112.39.5.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Stop great item technology art. Art upon western sound including another world wife.",
+        "bio": "Billion concern wife you will democratic someone while.\nSecond suddenly continue whole study professor rest agreement. Your also inside play since."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
