@@ -1,0 +1,25 @@
+{
+    "name": "Janet Garcia",
+    "age": 51,
+    "address": {
+        "street": "Michelle Common",
+        "city": "North David",
+        "state": "Kansas",
+        "zip": "35247"
+    },
+    "contact": {
+        "phone": "001-736-210-5673",
+        "servicePhone": "800204692"
+    },
+    "birthday": "1974-19-09",
+    "ip": "220.133.75.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Her ready continue stop hot miss magazine. Personal suffer analysis forward two amount.",
+        "bio": "Arm senior response song. Role choice like manage agreement still today bag. Herself another customer third west."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
