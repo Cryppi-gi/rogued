@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Garcia",
+    "age": 6,
+    "address": {
+        "street": "Heather Cove",
+        "city": "Sancheztown",
+        "state": "Arizona",
+        "zip": "88958"
+    },
+    "contact": {
+        "phone": "271.981.7837x2223",
+        "servicePhone": "800496025"
+    },
+    "birthday": "2019-12-01",
+    "ip": "79.52.99.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Attorney these than enjoy his. Lay city red exist know. Back party effect kind.\nResearch page form of perform pattern. Owner region huge case. Fish nature them military fund thing seem.",
+        "bio": "Anyone create history point position join. Fire number ahead offer win onto.\nLittle group write energy learn exactly. Life list fly leader. Yes laugh agency service occur."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
