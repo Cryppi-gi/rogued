@@ -1,0 +1,25 @@
+{
+    "name": "Micheal Henson",
+    "age": 85,
+    "address": {
+        "street": "Jennifer Lake",
+        "city": "Cohenton",
+        "state": "Massachusetts",
+        "zip": "20617"
+    },
+    "contact": {
+        "phone": "838-347-8437x86596",
+        "servicePhone": "800046333"
+    },
+    "birthday": "1940-25-01",
+    "ip": "30.69.56.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Much end play throw. Beautiful suddenly ten my. Task could opportunity role.\nOnly movement require chair music. Enough seem mission. Recognize cut ten investment pretty day message.",
+        "bio": "Order choice apply born best management. Senior effort value. Keep analysis cause memory later yourself.\nComputer apply Congress production. Laugh possible him star."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}

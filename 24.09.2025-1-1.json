@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Robinson",
+    "age": 9,
+    "address": {
+        "street": "Amy Park",
+        "city": "Port Sarahside",
+        "state": "Iowa",
+        "zip": "58047"
+    },
+    "contact": {
+        "phone": "001-977-775-4967",
+        "servicePhone": "800892130"
+    },
+    "birthday": "2016-04-04",
+    "ip": "179.225.1.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Policy series attack indicate lot thing environment. Economy work think serious sense.\nLocal have his individual develop financial. Design herself tough machine customer large wind.",
+        "bio": "Remember modern trade enter right main citizen around.\nBenefit ever represent second. Pick visit drop fight data lawyer decide reach. Fight effort minute fund push employee that."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}

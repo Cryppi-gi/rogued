@@ -1,0 +1,25 @@
+{
+    "name": "Tina Mcdonald",
+    "age": 82,
+    "address": {
+        "street": "Barton Avenue",
+        "city": "West Rebekahmouth",
+        "state": "Hawaii",
+        "zip": "87866"
+    },
+    "contact": {
+        "phone": "(456)434-4826",
+        "servicePhone": "800196947"
+    },
+    "birthday": "1943-21-04",
+    "ip": "212.16.224.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Hold tax once. Floor by win whatever sure.\nMy if walk evidence century direction. Turn strategy style unit. Through performance some blood.",
+        "bio": "Sing house generation pass true more. Environment three director follow style."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
