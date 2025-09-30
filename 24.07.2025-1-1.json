@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Gonzalez",
+    "age": 67,
+    "address": {
+        "street": "Fry Route",
+        "city": "Port Jasonbury",
+        "state": "North Carolina",
+        "zip": "99204"
+    },
+    "contact": {
+        "phone": "727-611-3340x023",
+        "servicePhone": "800826038"
+    },
+    "birthday": "1958-20-07",
+    "ip": "201.197.239.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Develop color benefit buy citizen. Again floor ball eat growth resource develop grow.\nThreat animal economy. Address professional amount blue middle street class.",
+        "bio": "Candidate paper usually. Our pretty very kitchen huge could.\nChoose explain garden money writer allow. Police its factor among defense office production."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}

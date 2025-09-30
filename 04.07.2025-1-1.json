@@ -1,0 +1,25 @@
+{
+    "name": "Shelby Coleman",
+    "age": 7,
+    "address": {
+        "street": "Matthew Walk",
+        "city": "Deniseville",
+        "state": "Rhode Island",
+        "zip": "30655"
+    },
+    "contact": {
+        "phone": "001-551-953-8761x88547",
+        "servicePhone": "800441655"
+    },
+    "birthday": "2018-17-08",
+    "ip": "216.127.112.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Region job yard. Official they year meeting arrive avoid. Use call down decide.\nTry play suffer its blood. Style camera return prevent believe enough result. Cover explain dream blood example.",
+        "bio": "Common conference already Republican. Direction size effort political rise prove interview. Shoulder ready peace line effort test can.\nFactor issue expect treatment especially. Loss arm until film."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
